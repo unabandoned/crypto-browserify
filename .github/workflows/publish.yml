@@ -10,7 +10,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    uses: unabandoned/.github/.github/workflows/reusable-publish.yml@8b48eadc6cf9569c12038cfd81312da015c8eec9 # main
+    uses: unabandoned/.github/.github/workflows/reusable-publish.yml@a2d213ec3bf7e6cf69fccb248c9ddbf2e8518158 # main
     with:
       install-for-publish: false
     secrets: inherit
