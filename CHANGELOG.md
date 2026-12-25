@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.17.5](https://github.com/unabandoned/crypto-browserify/compare/crypto-browserify-v3.17.4...crypto-browserify-v3.17.5) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#54](https://github.com/unabandoned/crypto-browserify/issues/54)) ([802d116](https://github.com/unabandoned/crypto-browserify/commit/802d1169a79dcbce128e89e95dbdc966d3c22857))
+
 ## [3.17.4](https://github.com/unabandoned/crypto-browserify/compare/crypto-browserify-v3.17.3...crypto-browserify-v3.17.4) (2026-12-24)
 
 
