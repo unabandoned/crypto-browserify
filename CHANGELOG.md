@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.17.4](https://github.com/unabandoned/crypto-browserify/compare/crypto-browserify-v3.17.3...crypto-browserify-v3.17.4) (2026-12-24)
+
+
+### Performance Improvements
+
+* sieve both halves of a safe prime in one pass ([#51](https://github.com/unabandoned/crypto-browserify/issues/51)) ([b8e2ba1](https://github.com/unabandoned/crypto-browserify/commit/b8e2ba180da6dd8280f473b67c3218e918a4eb44))
+
 ## [3.17.3](https://github.com/unabandoned/crypto-browserify/compare/crypto-browserify-v3.17.2...crypto-browserify-v3.17.3) (2026-10-09)
 
 
