@@ -2,7 +2,6 @@
   "name": "@unabandoned/crypto-browserify",
   "version": "3.17.4",
   "files": [
-    "CHANGELOG.md",
     "ecdh.js",
     "hash.js",
     "index.js",
